@@ -1,0 +1,161 @@
+Phase 1 – Project Foundation (Week 1)
+
+This phase establishes the architecture and core infrastructure.
+
+Initialize Git repository
+Configure FastAPI project
+Set up Clean Architecture folder structure
+Configure environment variables
+Connect to Neon PostgreSQL
+Set up SQLAlchemy (async)
+Configure Alembic migrations
+Add structured logging
+Implement centralized exception handling
+Add middleware (CORS, request logging)
+Create reusable API response format
+Add Docker and Docker Compose
+Configure Ruff, Black, isort, and pre-commit hooks
+Set up GitHub Actions for CI
+
+Outcome: A production-ready backend skeleton.
+
+Phase 2 – Authentication & Authorization
+
+This is the most important module because everything else depends on it.
+
+User registration
+Login
+JWT access tokens
+Refresh tokens
+Password hashing (bcrypt)
+Email verification
+Forgot/reset password
+Role-based access control (User/Admin)
+OAuth (Google, GitHub) (optional initially)
+
+Database tables:
+
+users
+roles
+refresh_tokens
+Phase 3 – User Dashboard
+
+Build APIs to support a rich dashboard.
+
+Examples:
+
+Total learning hours
+Current roadmap
+Today's tasks
+Current streak
+XP
+Badges
+Weekly progress
+Completion percentage
+Phase 4 – AI Roadmap Generator (Core Feature)
+
+This is the heart of the application.
+
+Input:
+
+Goal
+Skill level
+Available hours
+Target date
+Preferred learning style
+
+Output:
+
+Weekly roadmap
+Daily tasks
+Resources
+Projects
+Revision schedule
+Mock interview plan
+
+Store the generated roadmap in the database.
+
+Phase 5 – Progress Tracking
+
+Allow users to:
+
+Mark tasks complete
+Track completion
+View progress history
+Calculate XP
+Update streaks automatically
+Phase 6 – AI Mentor
+
+A ChatGPT-like interface where users can:
+
+Ask programming questions
+Get explanations
+Generate examples
+Debug code
+Review projects
+Receive interview guidance
+
+Persist chat history.
+
+Phase 7 – Analytics
+
+Generate:
+
+Learning hours
+Weekly progress
+Topic mastery
+Quiz accuracy
+Time spent
+Consistency score
+
+These APIs will power frontend charts.
+
+Phase 8 – Quiz Engine
+
+Support:
+
+AI-generated quizzes
+MCQs
+Coding questions
+Flashcards
+Scoring
+Quiz history
+Phase 9 – Gamification
+
+Add:
+
+XP
+Levels
+Streaks
+Badges
+Leaderboards
+Achievements
+Phase 10 – Calendar
+
+Generate:
+
+Daily schedule
+Milestones
+Quiz reminders
+Revision reminders
+Google Calendar integration
+ICS export
+Phase 11 – PDF Export
+
+Export a roadmap with:
+
+Cover page
+Weekly plan
+Projects
+Resources
+Charts
+Recommendations
+Phase 12 – Admin Dashboard
+
+Admin capabilities:
+
+User management
+AI usage monitoring
+Analytics
+Reports
+Feedback moderation
